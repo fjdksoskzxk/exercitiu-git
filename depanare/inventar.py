@@ -9,7 +9,10 @@ def incarca(cale):
 
 
 def port_numar(valoare):
-    return int(valoare)
+    try:
+        return int(valoare)
+    except (TypeError, ValueError):
+        return None
 
 
 def inventariaza(tinte, prag):
@@ -18,6 +21,9 @@ def inventariaza(tinte, prag):
     for tinta in tinte:
         serviciu = tinta.get("serviciu", "necunoscut")
         port = port_numar(tinta["port"])
+        if port is None:
+            print(f"sar peste {tinta['ip']} : port invalid {tinta['port']}")
+            continue
         servicii[serviciu] = []
         servicii[serviciu].append(port)
         if port > prag:
