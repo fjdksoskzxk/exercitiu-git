@@ -16,7 +16,7 @@ def inventariaza(tinte, prag):
     servicii = {}
     peste_prag = []
     for tinta in tinte:
-        serviciu = tinta["serviciu"]
+        serviciu = tinta.get("serviciu", "necunoscut")
         port = port_numar(tinta["port"])
         servicii[serviciu] = []
         servicii[serviciu].append(port)
