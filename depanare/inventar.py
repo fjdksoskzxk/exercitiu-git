@@ -39,7 +39,7 @@ def salveaza_raport(cale, tinte, servicii, peste_prag, prag):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("fisier")
-    parser.add_argument("--prag", default="1024")
+    parser.add_argument("--prag", type=int, default=1024)
     argumente = parser.parse_args()
 
     tinte = incarca(argumente.fisier)
