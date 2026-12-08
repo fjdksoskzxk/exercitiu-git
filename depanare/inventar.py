@@ -3,8 +3,8 @@ import json
 
 
 def incarca(cale):
-with open(cale, encoding="utf-8") as fisier:
-    tinte = json.load(fisier)
+    with open(cale, encoding="utf-8") as fisier:
+        tinte = json.load(fisier)
 
 
 def port_numar(valoare):
