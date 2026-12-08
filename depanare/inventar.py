@@ -5,6 +5,7 @@ import json
 def incarca(cale):
     with open(cale, encoding="utf-8") as fisier:
         tinte = json.load(fisier)
+    return tinte
 
 
 def port_numar(valoare):
