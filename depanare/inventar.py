@@ -43,7 +43,7 @@ def main():
     argumente = parser.parse_args()
 
     tinte = incarca(argumente.fisier)
-    print("Tinte citite: " + len(tinte))
+    print(f"Tinte citite: {len(tinte)}")
     servicii, peste_prag = inventariaza(tinte, argumente.prag)
 
     for serviciu, porturi in servicii.items():
