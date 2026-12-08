@@ -25,9 +25,9 @@ def inventariaza(tinte, prag):
             print(f"sar peste {tinta['ip']} : port invalid {tinta['port']}")
             continue
         servicii.setdefault(serviciu, []).append(port)
-        if port > prag:
+        if port > prag and tinta["ip"] not in peste_prag:
             peste_prag.append(tinta["ip"])
-        return servicii, peste_prag
+    return servicii, peste_prag
 
 
 def salveaza_raport(cale, tinte, servicii, peste_prag, prag):
